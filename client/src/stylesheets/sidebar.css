@@ -1,0 +1,76 @@
+
+.sidebar {
+    background-color: white;
+    border-right: 1px solid black;
+    padding: 10px;
+    width: 200px; 
+  }
+
+
+  .home-link {
+    margin-bottom: 20px;
+  }
+  
+  .home-link div {
+    color: black;
+    padding: 10px;
+    background-color: lightgrey;
+    padding-top:10px;
+    cursor: pointer;
+  }
+  
+  .home-link div:hover {
+    background-color: #FF4500; 
+  }
+  
+  .home-link.active div {
+    background-color: #FF4500;
+  }
+  
+
+  .sidebar hr {
+    border-color: black;
+    margin: 10px 0;
+  }
+  
+
+  .sidebar h3 {
+    text-align: left;
+  }
+  
+
+  .create-community-button {
+    background-color: grey;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  
+  .create-community-button:hover {
+    background-color: #FF4500;
+  }
+  
+  .create-community-button.active {
+    background-color: #FF4500;
+  }
+  
+
+  .sidebar ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .sidebar ul li {
+    padding: 8px;
+    cursor: pointer;
+  }
+  
+  .sidebar ul li:hover {
+    background-color: #FF4500;
+  }
+  
+  .sidebar ul li.active {
+    background-color: #ADD8E6;
+  }
+  

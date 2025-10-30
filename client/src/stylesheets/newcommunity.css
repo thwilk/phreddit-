@@ -1,0 +1,68 @@
+
+.new-community-page {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 600px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.new-community-page h1 {
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  color: #333;
+  text-align: center;
+}
+
+.new-community-page label {
+  font-size: 0.95em;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.new-community-page input[type="text"],
+.new-community-page textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  font-size: 1em;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.new-community-page textarea {
+  min-height: 80px;
+}
+
+.new-community-page button {
+  background-color: #ff4500;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+.new-community-page button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+.new-community-page button:hover:not(:disabled) {
+  background-color: #e03e00;
+}
+
+.error {
+  font-size: 0.85em;
+  color: #e03e00;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
